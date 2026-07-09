@@ -1,0 +1,11 @@
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\bin\Debug\net10.0\SqlDbaMcp.Features.deps.json
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\bin\Debug\net10.0\SqlDbaMcp.Features.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\bin\Debug\net10.0\SqlDbaMcp.Features.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.AssemblyInfoInputs.cache
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.AssemblyInfo.cs
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.csproj.CoreCompileInputs.cache
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\refint\SqlDbaMcp.Features.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\ref\SqlDbaMcp.Features.dll

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SqlDbaMcp.Core/SqlDbaMcp.Core.csproj" />
+    <Project Path="src/SqlDbaMcp.Features/SqlDbaMcp.Features.csproj" />
+    <Project Path="src/SqlDbaMcp.Infrastructure/SqlDbaMcp.Infrastructure.csproj" />
+    <Project Path="src/SqlDbaMcp.Server/SqlDbaMcp.Server.csproj" />
+    <Project Path="src/SqlDbaMcp.Shared/SqlDbaMcp.Shared.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,11 @@
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\bin\Debug\net10.0\SqlDbaMcp.Shared.deps.json
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\bin\Debug\net10.0\SqlDbaMcp.Shared.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\bin\Debug\net10.0\SqlDbaMcp.Shared.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\obj\Debug\net10.0\SqlDbaMcp.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\obj\Debug\net10.0\SqlDbaMcp.Shared.AssemblyInfoInputs.cache
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\obj\Debug\net10.0\SqlDbaMcp.Shared.AssemblyInfo.cs
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\obj\Debug\net10.0\SqlDbaMcp.Shared.csproj.CoreCompileInputs.cache
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\obj\Debug\net10.0\SqlDbaMcp.Shared.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\obj\Debug\net10.0\refint\SqlDbaMcp.Shared.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\obj\Debug\net10.0\SqlDbaMcp.Shared.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Shared\obj\Debug\net10.0\ref\SqlDbaMcp.Shared.dll
