@@ -7,10 +7,14 @@ public static class ServiceCollectionExtensions
     public static IServiceCollection AddApplication(
         this IServiceCollection services)
     {
-        services.AddScoped<
+     services.AddScoped<
             ServerInformation.IServerInformationService,
             ServerInformation.ServerInformationService>();
 
-        return services;
+    services.AddScoped<
+             DatabaseInformation.IDatabaseInformationService,
+             DatabaseInformation.DatabaseInformationService>();
+
+return services;
     }
 }

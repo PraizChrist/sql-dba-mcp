@@ -21,6 +21,7 @@ public static class ServiceCollectionExtensions
 
         // Register repositories
         services.AddScoped<IServerInformationRepository, ServerInformationRepository>();
+        services.AddScoped<IDatabaseInformationRepository, DatabaseInformationRepository>();
 
         return services;
     }
