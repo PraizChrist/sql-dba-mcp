@@ -32,7 +32,11 @@
           "net10.0": {
             "framework": "net10.0",
             "targetAlias": "net10.0",
-            "projectReferences": {}
+            "projectReferences": {
+              "C:\\Dev\\sql-dba-mcp\\src\\SqlDbaMcp.Shared\\SqlDbaMcp.Shared.csproj": {
+                "projectPath": "C:\\Dev\\sql-dba-mcp\\src\\SqlDbaMcp.Shared\\SqlDbaMcp.Shared.csproj"
+              }
+            }
           }
         },
         "warningProperties": {
