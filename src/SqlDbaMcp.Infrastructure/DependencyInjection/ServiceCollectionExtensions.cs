@@ -1,0 +1,23 @@
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using SqlDbaMcp.Infrastructure.Configuration;
+using SqlDbaMcp.Infrastructure.Sql;
+
+namespace SqlDbaMcp.Infrastructure.DependencyInjection;
+
+public static class ServiceCollectionExtensions
+{
+    public static IServiceCollection AddInfrastructure(
+        this IServiceCollection services,
+        IConfiguration configuration)
+    {
+        // Bind SqlServer section to SqlServerOptions
+        services.Configure<SqlServerOptions>(
+            configuration.GetSection(SqlServerOptions.SectionName));
+
+        // Register the SQL Connection Factory
+        services.AddSingleton<IDbConnectionFactory, SqlConnectionFactory>();
+
+        return services;
+    }
+}
