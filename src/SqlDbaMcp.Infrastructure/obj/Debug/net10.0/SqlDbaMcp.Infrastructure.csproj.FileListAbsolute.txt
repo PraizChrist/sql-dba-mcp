@@ -9,3 +9,10 @@ C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\obj\Debug\net10.0\SqlDbaMcp.Infr
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\obj\Debug\net10.0\refint\SqlDbaMcp.Infrastructure.dll
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\obj\Debug\net10.0\SqlDbaMcp.Infrastructure.pdb
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\obj\Debug\net10.0\ref\SqlDbaMcp.Infrastructure.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\obj\Debug\net10.0\SqlDbaMcp.Infrastructure.csproj.AssemblyReference.cache
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\obj\Debug\net10.0\SqlDbaMcp.Infrastructure.sourcelink.json
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\bin\Debug\net10.0\SqlDbaMcp.Core.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\bin\Debug\net10.0\SqlDbaMcp.Shared.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\bin\Debug\net10.0\SqlDbaMcp.Core.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\bin\Debug\net10.0\SqlDbaMcp.Shared.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Infrastructure\obj\Debug\net10.0\SqlDbaMc.5B2E17F9.Up2Date

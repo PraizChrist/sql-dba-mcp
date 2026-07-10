@@ -1,5 +1,11 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
+  <ItemGroup>
+    <ProjectReference Include="..\SqlDbaMcp.Infrastructure\SqlDbaMcp.Infrastructure.csproj" />
+    <ProjectReference Include="..\SqlDbaMcp.Core\SqlDbaMcp.Core.csproj" />
+    <ProjectReference Include="..\SqlDbaMcp.Shared\SqlDbaMcp.Shared.csproj" />
+  </ItemGroup>
+
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>

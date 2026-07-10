@@ -9,3 +9,12 @@ C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.d
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\refint\SqlDbaMcp.Features.dll
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.pdb
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\ref\SqlDbaMcp.Features.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.sourcelink.json
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\bin\Debug\net10.0\SqlDbaMcp.Core.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\bin\Debug\net10.0\SqlDbaMcp.Infrastructure.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\bin\Debug\net10.0\SqlDbaMcp.Shared.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\bin\Debug\net10.0\SqlDbaMcp.Infrastructure.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\bin\Debug\net10.0\SqlDbaMcp.Core.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\bin\Debug\net10.0\SqlDbaMcp.Shared.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMcp.Features.csproj.AssemblyReference.cache
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Features\obj\Debug\net10.0\SqlDbaMc.FF0F703B.Up2Date

@@ -9,3 +9,4 @@ C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\SqlDbaMcp.Core.dll
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\refint\SqlDbaMcp.Core.dll
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\SqlDbaMcp.Core.pdb
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\ref\SqlDbaMcp.Core.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\SqlDbaMcp.Core.sourcelink.json
