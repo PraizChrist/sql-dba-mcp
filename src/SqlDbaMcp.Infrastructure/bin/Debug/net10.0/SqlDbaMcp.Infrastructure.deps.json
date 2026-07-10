@@ -408,6 +408,9 @@
         }
       },
       "SqlDbaMcp.Core/1.0.0": {
+        "dependencies": {
+          "SqlDbaMcp.Shared": "1.0.0"
+        },
         "runtime": {
           "SqlDbaMcp.Core.dll": {
             "assemblyVersion": "1.0.0.0",

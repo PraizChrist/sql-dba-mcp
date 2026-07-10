@@ -378,6 +378,20 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
+      "SqlDbaMcp.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "SqlDbaMcp.Core": "1.0.0",
+          "SqlDbaMcp.Shared": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/SqlDbaMcp.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/SqlDbaMcp.Application.dll": {}
+        }
+      },
       "SqlDbaMcp.Core/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -964,6 +978,11 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "SqlDbaMcp.Application/1.0.0": {
+      "type": "project",
+      "path": "../SqlDbaMcp.Application/SqlDbaMcp.Application.csproj",
+      "msbuildProject": "../SqlDbaMcp.Application/SqlDbaMcp.Application.csproj"
+    },
     "SqlDbaMcp.Core/1.0.0": {
       "type": "project",
       "path": "../SqlDbaMcp.Core/SqlDbaMcp.Core.csproj",
@@ -988,6 +1007,7 @@
   "projectFileDependencyGroups": {
     "net10.0": [
       "ModelContextProtocol >= 1.4.1",
+      "SqlDbaMcp.Application >= 1.0.0",
       "SqlDbaMcp.Core >= 1.0.0",
       "SqlDbaMcp.Features >= 1.0.0",
       "SqlDbaMcp.Shared >= 1.0.0"
@@ -1026,6 +1046,9 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
+            "C:\\Dev\\sql-dba-mcp\\src\\SqlDbaMcp.Application\\SqlDbaMcp.Application.csproj": {
+              "projectPath": "C:\\Dev\\sql-dba-mcp\\src\\SqlDbaMcp.Application\\SqlDbaMcp.Application.csproj"
+            },
             "C:\\Dev\\sql-dba-mcp\\src\\SqlDbaMcp.Core\\SqlDbaMcp.Core.csproj": {
               "projectPath": "C:\\Dev\\sql-dba-mcp\\src\\SqlDbaMcp.Core\\SqlDbaMcp.Core.csproj"
             },

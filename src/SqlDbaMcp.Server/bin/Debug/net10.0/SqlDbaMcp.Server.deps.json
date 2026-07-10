@@ -9,6 +9,7 @@
       "SqlDbaMcp.Server/1.0.0": {
         "dependencies": {
           "ModelContextProtocol": "1.4.1",
+          "SqlDbaMcp.Application": "1.0.0",
           "SqlDbaMcp.Core": "1.0.0",
           "SqlDbaMcp.Features": "1.0.0",
           "SqlDbaMcp.Shared": "1.0.0"
@@ -277,6 +278,18 @@
           }
         }
       },
+      "SqlDbaMcp.Application/1.0.0": {
+        "dependencies": {
+          "SqlDbaMcp.Core": "1.0.0",
+          "SqlDbaMcp.Shared": "1.0.0"
+        },
+        "runtime": {
+          "SqlDbaMcp.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
       "SqlDbaMcp.Core/1.0.0": {
         "dependencies": {
           "SqlDbaMcp.Shared": "1.0.0"
@@ -463,6 +476,11 @@
       "sha512": "sha512-t8S9IDpjJKsLpLkeBdW8cWtcPyYqrGu93Dej1RO6WwuL/lkFSqWlan3rMJfortqz1mRIh+sys2AFsSA6jWJ3Jg==",
       "path": "system.security.cryptography.protecteddata/9.0.13",
       "hashPath": "system.security.cryptography.protecteddata.9.0.13.nupkg.sha512"
+    },
+    "SqlDbaMcp.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     },
     "SqlDbaMcp.Core/1.0.0": {
       "type": "project",

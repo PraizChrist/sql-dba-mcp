@@ -10,3 +10,7 @@ C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\refint\SqlDbaMcp.Core.dl
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\SqlDbaMcp.Core.pdb
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\ref\SqlDbaMcp.Core.dll
 C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\SqlDbaMcp.Core.sourcelink.json
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\bin\Debug\net10.0\SqlDbaMcp.Shared.dll
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\bin\Debug\net10.0\SqlDbaMcp.Shared.pdb
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\SqlDbaMcp.Core.csproj.AssemblyReference.cache
+C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Core\obj\Debug\net10.0\SqlDbaMc.9BCDC5D5.Up2Date

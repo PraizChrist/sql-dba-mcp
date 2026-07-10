@@ -7,14 +7,30 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "SqlDbaMcp.Core/1.0.0": {
+        "dependencies": {
+          "SqlDbaMcp.Shared": "1.0.0"
+        },
         "runtime": {
           "SqlDbaMcp.Core.dll": {}
+        }
+      },
+      "SqlDbaMcp.Shared/1.0.0": {
+        "runtime": {
+          "SqlDbaMcp.Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "SqlDbaMcp.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SqlDbaMcp.Shared/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

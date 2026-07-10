@@ -1,4 +1,5 @@
 using Microsoft.Extensions.DependencyInjection;
+using SqlDbaMcp.Application.DependencyInjection;
 using SqlDbaMcp.Core.Interfaces;
 using SqlDbaMcp.Infrastructure.DependencyInjection;
 
@@ -6,6 +7,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Register Infrastructure Services
 builder.Services.AddInfrastructure(builder.Configuration);
+builder.Services.AddApplication();
 
 var app = builder.Build();
 

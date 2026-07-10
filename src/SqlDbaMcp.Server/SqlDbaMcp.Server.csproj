@@ -4,6 +4,7 @@
     <ProjectReference Include="..\SqlDbaMcp.Features\SqlDbaMcp.Features.csproj" />
     <ProjectReference Include="..\SqlDbaMcp.Core\SqlDbaMcp.Core.csproj" />
     <ProjectReference Include="..\SqlDbaMcp.Shared\SqlDbaMcp.Shared.csproj" />
+    <ProjectReference Include="..\SqlDbaMcp.Application\SqlDbaMcp.Application.csproj" />
   </ItemGroup>
 
   <ItemGroup>

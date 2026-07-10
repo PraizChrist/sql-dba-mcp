@@ -1,5 +1,6 @@
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using SqlDbaMcp.Core.Interfaces;
 using SqlDbaMcp.Infrastructure.Configuration;
 using SqlDbaMcp.Infrastructure.Sql;
 
@@ -17,6 +18,9 @@ public static class ServiceCollectionExtensions
 
         // Register the SQL Connection Factory
         services.AddSingleton<IDbConnectionFactory, SqlConnectionFactory>();
+
+        // Register repositories
+        services.AddScoped<IServerInformationRepository, ServerInformationRepository>();
 
         return services;
     }

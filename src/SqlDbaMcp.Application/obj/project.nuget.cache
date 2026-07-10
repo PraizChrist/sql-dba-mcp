@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "D09kOc7JmMk=",
+  "success": true,
+  "projectFilePath": "C:\\Dev\\sql-dba-mcp\\src\\SqlDbaMcp.Application\\SqlDbaMcp.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PraiseUgwunna\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0-preview.7.25380.108\\microsoft.extensions.dependencyinjection.abstractions.10.0.0-preview.7.25380.108.nupkg.sha512"
+  ],
+  "logs": []
+}
