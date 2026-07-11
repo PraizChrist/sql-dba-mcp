@@ -258,3 +258,18 @@ The project is progressing through incremental feature releases with a focus on 
 Current Milestone:
 
 **v0.2.0 – Application Layer & Server Information**
+
+
+## MCP Tools
+
+The server currently exposes the following AI tools:
+
+- GetServerInformation
+- GetDatabases
+
+These tools can be consumed by any MCP-compatible client such as:
+
+- MCP Inspector
+- VS Code
+- GitHub Copilot
+- Claude Desktop

@@ -57,3 +57,14 @@ The format is based on **Keep a Changelog** and follows **Semantic Versioning**.
 - Infrastructure project
 - Shared project
 - SQL Server connectivity
+
+
+
+## v0.3.0
+
+### Added
+
+- Integrated official Model Context Protocol (MCP) SDK.
+- Exposed `GetServerInformation` as an MCP Tool.
+- Exposed `GetDatabases` as an MCP Tool.
+- Verified interoperability using the official MCP Inspector.
