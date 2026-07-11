@@ -1,3 +1,4 @@
+using SqlDbaMcp.Server.Tools;
 using ModelContextProtocol.AspNetCore;
 using Serilog;
 using SqlDbaMcp.Server.Middleware;
@@ -13,7 +14,7 @@ builder.Services.AddSwaggerGen();
 
 builder.Services.AddMcpServer()
     .WithHttpTransport()
-    .WithToolsFromAssembly();
+    .WithTools<ServerInformationTool>();
 
 Log.Logger = new LoggerConfiguration()
     .WriteTo.Console()
