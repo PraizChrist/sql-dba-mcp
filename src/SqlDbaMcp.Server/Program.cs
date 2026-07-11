@@ -14,7 +14,8 @@ builder.Services.AddSwaggerGen();
 
 builder.Services.AddMcpServer()
     .WithHttpTransport()
-    .WithTools<ServerInformationTool>();
+    .WithTools<ServerInformationTool>()
+    .WithTools<DatabaseInformationTool>();
 
 Log.Logger = new LoggerConfiguration()
     .WriteTo.Console()
