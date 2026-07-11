@@ -1,3 +1,4 @@
+using SqlDbaMcp.Infrastructure.Repositories.ActiveSessions;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using SqlDbaMcp.Core.Interfaces;
@@ -22,6 +23,7 @@ public static class ServiceCollectionExtensions
         // Register repositories
         services.AddScoped<IServerInformationRepository, ServerInformationRepository>();
         services.AddScoped<IDatabaseInformationRepository, DatabaseInformationRepository>();
+        services.AddScoped<IActiveSessionRepository, ActiveSessionRepository>();
 
         return services;
     }

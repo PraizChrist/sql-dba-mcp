@@ -1,3 +1,4 @@
+using SqlDbaMcp.Application.ActiveSessions;
 using SqlDbaMcp.Server.Tools;
 using ModelContextProtocol.AspNetCore;
 using Serilog;
@@ -15,7 +16,8 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddMcpServer()
     .WithHttpTransport()
     .WithTools<ServerInformationTool>()
-    .WithTools<DatabaseInformationTool>();
+    .WithTools<DatabaseInformationTool>()
+    .WithTools<ActiveSessionTool>();
 
 Log.Logger = new LoggerConfiguration()
     .WriteTo.Console()
@@ -55,6 +57,14 @@ app.MapGet(
     async (IDatabaseInformationService service) =>
     {
         return Results.Ok(await service.GetDatabasesAsync());
+    });
+
+    // Active Sessions Endpoint
+app.MapGet(
+    "/api/active-sessions",
+    async (IActiveSessionService service) =>
+    {
+        return Results.Ok(await service.GetActiveSessionsAsync());
     });
 
     app.MapMcp("/mcp");

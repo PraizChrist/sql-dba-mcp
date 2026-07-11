@@ -15,6 +15,10 @@ public static class ServiceCollectionExtensions
              DatabaseInformation.IDatabaseInformationService,
              DatabaseInformation.DatabaseInformationService>();
 
+    services.AddScoped<
+    ActiveSessions.IActiveSessionService,
+    ActiveSessions.ActiveSessionService>();
+
 return services;
     }
 }
