@@ -50,11 +50,11 @@ SQL DBA MCP provides a structured API that exposes these capabilities through re
 | Repository Pattern | ✅ Complete |
 | Application Service Layer | ✅ Complete |
 | Server Information | ✅ Complete |
-| Database Inventory | 🚧 In Progress |
-| Active Sessions | 📅 Planned |
-| Blocking Monitor | 📅 Planned |
-| Wait Statistics | 📅 Planned |
-| Backup Monitoring | 📅 Planned |
+| Database Inventory | ✅ Complete |
+| Active Sessions| ✅ Complete |
+| Blocking Monitor | ✅ Complete |
+| Wait Statistics | ✅ Complete |
+| Backup Monitoring | ✅ Complete |
 | SQL Agent Monitoring | 📅 Planned |
 | Security Audit | 📅 Planned |
 | MCP Tool Integration | 📅 Planned |
