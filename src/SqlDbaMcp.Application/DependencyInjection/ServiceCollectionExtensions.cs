@@ -23,6 +23,10 @@ public static class ServiceCollectionExtensions
     BlockingSessions.IBlockingSessionService,
     BlockingSessions.BlockingSessionService>();
 
+    services.AddScoped<
+    WaitStatistics.IWaitStatisticService,
+    WaitStatistics.WaitStatisticService>();
+
 return services;
     }
 }

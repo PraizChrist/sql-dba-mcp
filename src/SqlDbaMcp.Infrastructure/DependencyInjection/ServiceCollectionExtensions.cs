@@ -1,3 +1,4 @@
+using SqlDbaMcp.Infrastructure.Repositories.WaitStatistics;
 using SqlDbaMcp.Infrastructure.Repositories.BlockingSessions;
 using SqlDbaMcp.Infrastructure.Repositories.ActiveSessions;
 using Microsoft.Extensions.Configuration;
@@ -26,7 +27,7 @@ public static class ServiceCollectionExtensions
         services.AddScoped<IDatabaseInformationRepository, DatabaseInformationRepository>();
         services.AddScoped<IActiveSessionRepository, ActiveSessionRepository>();
         services.AddScoped<IBlockingSessionRepository, BlockingSessionRepository>();
-        
+        services.AddScoped<IWaitStatisticRepository, WaitStatisticRepository>();
     
 
         return services;

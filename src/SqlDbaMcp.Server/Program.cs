@@ -1,3 +1,4 @@
+using SqlDbaMcp.Application.WaitStatistics;
 using SqlDbaMcp.Application.BlockingSessions;
 using SqlDbaMcp.Application.ActiveSessions;
 using SqlDbaMcp.Server.Tools;
@@ -19,7 +20,8 @@ builder.Services.AddMcpServer()
     .WithTools<ServerInformationTool>()
     .WithTools<DatabaseInformationTool>()
     .WithTools<ActiveSessionTool>()
-    .WithTools<BlockingSessionTool>();
+    .WithTools<BlockingSessionTool>()
+    .WithTools<WaitStatisticTool>();
 
 Log.Logger = new LoggerConfiguration()
     .WriteTo.Console()
@@ -78,5 +80,12 @@ app.MapGet(
     });
 
     app.MapMcp("/mcp");
+
+    app.MapGet(
+    "/api/wait-statistics",
+    async (IWaitStatisticService service) =>
+    {
+        return Results.Ok(await service.GetWaitStatisticsAsync());
+    });
 
 app.Run();
