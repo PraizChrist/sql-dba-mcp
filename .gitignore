@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+
+# Logs
+logs/
+*.log
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Test Results
+TestResults/
+
+# NuGet
+*.nupkg
+
+# OS files
+.DS_Store
+Thumbs.db
