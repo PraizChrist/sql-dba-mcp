@@ -1,3 +1,4 @@
+using SqlDbaMcp.Application.Backups;
 using SqlDbaMcp.Application.LongRunningQueries;
 using SqlDbaMcp.Application.WaitStatistics;
 using SqlDbaMcp.Application.BlockingSessions;
@@ -23,7 +24,8 @@ builder.Services.AddMcpServer()
     .WithTools<ActiveSessionTool>()
     .WithTools<BlockingSessionTool>()
     .WithTools<WaitStatisticTool>()
-    .WithTools<LongRunningQueryTool>();
+    .WithTools<LongRunningQueryTool>()
+    .WithTools<BackupHistoryTool>();
 
 Log.Logger = new LoggerConfiguration()
     .WriteTo.Console()
@@ -95,6 +97,14 @@ app.MapGet(
     async (ILongRunningQueryService service) =>
     {
         return Results.Ok(await service.GetLongRunningQueriesAsync());
+    });
+
+
+    app.MapGet(
+    "/api/backup-history",
+    async (IBackupHistoryService service) =>
+    {
+        return Results.Ok(await service.GetBackupHistoryAsync());
     });
 
 app.Run();

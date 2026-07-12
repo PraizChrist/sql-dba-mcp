@@ -31,6 +31,10 @@ public static class ServiceCollectionExtensions
     LongRunningQueries.ILongRunningQueryService,
     LongRunningQueries.LongRunningQueryService>();
 
+   services.AddScoped<
+    Backups.IBackupHistoryService,
+    Backups.BackupHistoryService>();
+
 return services;
     }
 }
