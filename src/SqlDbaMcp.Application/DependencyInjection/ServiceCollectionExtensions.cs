@@ -19,6 +19,10 @@ public static class ServiceCollectionExtensions
     ActiveSessions.IActiveSessionService,
     ActiveSessions.ActiveSessionService>();
 
+    services.AddScoped<
+    BlockingSessions.IBlockingSessionService,
+    BlockingSessions.BlockingSessionService>();
+
 return services;
     }
 }

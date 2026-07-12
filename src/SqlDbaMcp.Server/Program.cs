@@ -1,3 +1,4 @@
+using SqlDbaMcp.Application.BlockingSessions;
 using SqlDbaMcp.Application.ActiveSessions;
 using SqlDbaMcp.Server.Tools;
 using ModelContextProtocol.AspNetCore;
@@ -17,7 +18,8 @@ builder.Services.AddMcpServer()
     .WithHttpTransport()
     .WithTools<ServerInformationTool>()
     .WithTools<DatabaseInformationTool>()
-    .WithTools<ActiveSessionTool>();
+    .WithTools<ActiveSessionTool>()
+    .WithTools<BlockingSessionTool>();
 
 Log.Logger = new LoggerConfiguration()
     .WriteTo.Console()
@@ -65,6 +67,14 @@ app.MapGet(
     async (IActiveSessionService service) =>
     {
         return Results.Ok(await service.GetActiveSessionsAsync());
+    });
+
+    // Blocking Sessions Endpoint
+app.MapGet(
+    "/api/blocking-sessions",
+    async (IBlockingSessionService service) =>
+    {
+        return Results.Ok(await service.GetBlockingSessionsAsync());
     });
 
     app.MapMcp("/mcp");

@@ -1,3 +1,4 @@
+using SqlDbaMcp.Infrastructure.Repositories.BlockingSessions;
 using SqlDbaMcp.Infrastructure.Repositories.ActiveSessions;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -24,6 +25,9 @@ public static class ServiceCollectionExtensions
         services.AddScoped<IServerInformationRepository, ServerInformationRepository>();
         services.AddScoped<IDatabaseInformationRepository, DatabaseInformationRepository>();
         services.AddScoped<IActiveSessionRepository, ActiveSessionRepository>();
+        services.AddScoped<IBlockingSessionRepository, BlockingSessionRepository>();
+        
+    
 
         return services;
     }

@@ -1,0 +1,51 @@
+2026-07-12 02:25:45.174 +01:00 [INF] Now listening on: http://localhost:5104
+2026-07-12 02:25:45.235 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-12 02:25:45.236 +01:00 [INF] Hosting environment: Development
+2026-07-12 02:25:45.237 +01:00 [INF] Content root path: C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Server
+2026-07-12 02:25:52.106 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/v1/swagger.json - null null
+2026-07-12 02:25:52.322 +01:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-07-12 02:25:52.450 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 347.2419ms
+2026-07-12 02:26:12.458 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/api/blocking-sessions - null null
+2026-07-12 02:26:12.536 +01:00 [INF] Executing endpoint 'HTTP: GET /api/blocking-sessions'
+2026-07-12 02:26:13.166 +01:00 [INF] Setting HTTP status code 200.
+2026-07-12 02:26:13.175 +01:00 [INF] Writing value of type 'List`1' as Json.
+2026-07-12 02:26:13.186 +01:00 [INF] Executed endpoint 'HTTP: GET /api/blocking-sessions'
+2026-07-12 02:26:13.191 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/api/blocking-sessions - 200 null application/json; charset=utf-8 733.2221ms
+2026-07-12 02:26:48.827 +01:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5104/mcp - null null
+2026-07-12 02:26:48.830 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: DELETE /mcp/'
+2026-07-12 02:26:48.849 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: DELETE /mcp/'
+2026-07-12 02:26:48.850 +01:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5104/mcp - 200 0 null 23.3346ms
+2026-07-12 02:26:48.874 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 348
+2026-07-12 02:26:48.876 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:49.045 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0) method 'initialize' request handler called.
+2026-07-12 02:26:49.062 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:49.063 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 200 null text/event-stream 188.6625ms
+2026-07-12 02:26:49.063 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'initialize' request handler completed in 14.2371ms.
+2026-07-12 02:26:49.081 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 54
+2026-07-12 02:26:49.084 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:49.088 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:49.090 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 202 0 null 8.8772ms
+2026-07-12 02:26:49.092 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 79
+2026-07-12 02:26:49.094 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/mcp - null null
+2026-07-12 02:26:49.096 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:49.099 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: GET /mcp/'
+2026-07-12 02:26:49.102 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'logging/setLevel' request handler called.
+2026-07-12 02:26:49.109 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'logging/setLevel' request handler completed in 5.5204ms.
+2026-07-12 02:26:49.109 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:49.112 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 200 null text/event-stream 20.6868ms
+2026-07-12 02:26:54.766 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 85
+2026-07-12 02:26:54.768 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:54.771 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'tools/list' request handler called.
+2026-07-12 02:26:54.780 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'tools/list' request handler completed in 7.8372ms.
+2026-07-12 02:26:54.780 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:54.784 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 200 null text/event-stream 17.585ms
+2026-07-12 02:26:58.595 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 131
+2026-07-12 02:26:58.599 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:58.603 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'tools/call' request handler called.
+2026-07-12 02:26:58.658 +01:00 [INF] "get_blocking_sessions" completed. IsError = false.
+2026-07-12 02:26:58.662 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 02:26:58.662 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'tools/call' request handler completed in 50.1576ms.
+2026-07-12 02:26:58.662 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 200 null text/event-stream 67.8679ms
+2026-07-12 02:27:42.997 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: GET /mcp/'
+2026-07-12 02:27:43.000 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/mcp - 200 null text/event-stream 53905.2869ms
+2026-07-12 02:27:43.002 +01:00 [INF] Application is shutting down...
