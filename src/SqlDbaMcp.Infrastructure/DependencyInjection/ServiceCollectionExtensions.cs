@@ -1,3 +1,4 @@
+using SqlDbaMcp.Infrastructure.Repositories.LongRunningQueries;
 using SqlDbaMcp.Infrastructure.Repositories.WaitStatistics;
 using SqlDbaMcp.Infrastructure.Repositories.BlockingSessions;
 using SqlDbaMcp.Infrastructure.Repositories.ActiveSessions;
@@ -28,6 +29,7 @@ public static class ServiceCollectionExtensions
         services.AddScoped<IActiveSessionRepository, ActiveSessionRepository>();
         services.AddScoped<IBlockingSessionRepository, BlockingSessionRepository>();
         services.AddScoped<IWaitStatisticRepository, WaitStatisticRepository>();
+        services.AddScoped<ILongRunningQueryRepository, LongRunningQueryRepository>();
     
 
         return services;

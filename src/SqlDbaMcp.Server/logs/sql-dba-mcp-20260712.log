@@ -91,3 +91,70 @@
 2026-07-12 02:48:31.415 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: GET /mcp/'
 2026-07-12 02:48:31.418 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/mcp - 200 null text/event-stream 45065.7139ms
 2026-07-12 02:48:31.422 +01:00 [INF] Application is shutting down...
+2026-07-12 13:02:55.600 +01:00 [INF] Now listening on: http://localhost:5104
+2026-07-12 13:02:55.651 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-12 13:02:55.653 +01:00 [INF] Hosting environment: Development
+2026-07-12 13:02:55.654 +01:00 [INF] Content root path: C:\Dev\sql-dba-mcp\src\SqlDbaMcp.Server
+2026-07-12 13:03:03.772 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/v1/swagger.json - null null
+2026-07-12 13:03:03.922 +01:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-07-12 13:03:04.058 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 290.1661ms
+2026-07-12 13:03:18.549 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/api/long-running-queries - null null
+2026-07-12 13:03:18.569 +01:00 [INF] Executing endpoint 'HTTP: GET /api/long-running-queries'
+2026-07-12 13:03:19.186 +01:00 [INF] Setting HTTP status code 200.
+2026-07-12 13:03:19.197 +01:00 [INF] Writing value of type 'List`1' as Json.
+2026-07-12 13:03:19.211 +01:00 [INF] Executed endpoint 'HTTP: GET /api/long-running-queries'
+2026-07-12 13:03:19.215 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/api/long-running-queries - 200 null application/json; charset=utf-8 666.5105ms
+2026-07-12 13:03:54.035 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/index.html - null null
+2026-07-12 13:03:54.161 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/index.html - 200 null text/html;charset=utf-8 126.2256ms
+2026-07-12 13:03:54.242 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/swagger-ui.css - null null
+2026-07-12 13:03:54.242 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/index.css - null null
+2026-07-12 13:03:54.246 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/index.js - null null
+2026-07-12 13:03:54.247 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/swagger-ui-bundle.js - null null
+2026-07-12 13:03:54.247 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-12 13:03:54.250 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/index.js - 304 null null 3.5583ms
+2026-07-12 13:03:54.261 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/swagger-ui-standalone-preset.js - 304 null null 13.8609ms
+2026-07-12 13:03:54.262 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/index.css - 200 152 text/css 19.5102ms
+2026-07-12 13:03:54.262 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/swagger-ui.css - 200 26499 text/css 20.4532ms
+2026-07-12 13:03:54.270 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/swagger-ui-bundle.js - 304 null null 23.1238ms
+2026-07-12 13:03:54.557 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/v1/swagger.json - null null
+2026-07-12 13:03:54.561 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 4.1214ms
+2026-07-12 13:03:54.577 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/swagger/favicon-32x32.png - null null
+2026-07-12 13:03:54.581 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/swagger/favicon-32x32.png - 200 628 image/png 4.1322ms
+2026-07-12 13:04:00.965 +01:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5104/mcp - null null
+2026-07-12 13:04:00.967 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: DELETE /mcp/'
+2026-07-12 13:04:00.984 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: DELETE /mcp/'
+2026-07-12 13:04:00.985 +01:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5104/mcp - 200 0 null 19.7593ms
+2026-07-12 13:04:01.003 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 348
+2026-07-12 13:04:01.005 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:01.156 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0) method 'initialize' request handler called.
+2026-07-12 13:04:01.176 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:01.178 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'initialize' request handler completed in 14.8213ms.
+2026-07-12 13:04:01.178 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 200 null text/event-stream 174.9092ms
+2026-07-12 13:04:01.196 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 54
+2026-07-12 13:04:01.198 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:01.202 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:01.203 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 202 0 null 6.5426ms
+2026-07-12 13:04:01.203 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 79
+2026-07-12 13:04:01.207 +01:00 [INF] Request starting HTTP/1.1 GET http://localhost:5104/mcp - null null
+2026-07-12 13:04:01.211 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:01.214 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: GET /mcp/'
+2026-07-12 13:04:01.215 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'logging/setLevel' request handler called.
+2026-07-12 13:04:01.220 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'logging/setLevel' request handler completed in 3.3738ms.
+2026-07-12 13:04:01.220 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:01.224 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 200 null text/event-stream 20.6165ms
+2026-07-12 13:04:06.208 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 85
+2026-07-12 13:04:06.210 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:06.212 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'tools/list' request handler called.
+2026-07-12 13:04:06.222 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'tools/list' request handler completed in 9.1726ms.
+2026-07-12 13:04:06.222 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:06.225 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 200 null text/event-stream 16.7253ms
+2026-07-12 13:04:21.978 +01:00 [INF] Request starting HTTP/1.1 POST http://localhost:5104/mcp - application/json 134
+2026-07-12 13:04:21.982 +01:00 [INF] Executing endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:21.983 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'tools/call' request handler called.
+2026-07-12 13:04:22.042 +01:00 [INF] "get_long_running_queries" completed. IsError = false.
+2026-07-12 13:04:22.047 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: POST /mcp/'
+2026-07-12 13:04:22.047 +01:00 [INF] Server (SqlDbaMcp.Server 1.0.0.0), Client (inspector-client 0.22.0) method 'tools/call' request handler completed in 62.4267ms.
+2026-07-12 13:04:22.049 +01:00 [INF] Request finished HTTP/1.1 POST http://localhost:5104/mcp - 200 null text/event-stream 70.0446ms
+2026-07-12 13:05:59.525 +01:00 [INF] Executed endpoint 'MCP Streamable HTTP | HTTP: GET /mcp/'
+2026-07-12 13:05:59.527 +01:00 [INF] Request finished HTTP/1.1 GET http://localhost:5104/mcp - 200 null text/event-stream 118319.6354ms
+2026-07-12 13:05:59.532 +01:00 [INF] Application is shutting down...

@@ -27,6 +27,10 @@ public static class ServiceCollectionExtensions
     WaitStatistics.IWaitStatisticService,
     WaitStatistics.WaitStatisticService>();
 
+    services.AddScoped<
+    LongRunningQueries.ILongRunningQueryService,
+    LongRunningQueries.LongRunningQueryService>();
+
 return services;
     }
 }

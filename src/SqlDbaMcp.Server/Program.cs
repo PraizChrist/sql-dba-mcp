@@ -1,3 +1,4 @@
+using SqlDbaMcp.Application.LongRunningQueries;
 using SqlDbaMcp.Application.WaitStatistics;
 using SqlDbaMcp.Application.BlockingSessions;
 using SqlDbaMcp.Application.ActiveSessions;
@@ -21,7 +22,8 @@ builder.Services.AddMcpServer()
     .WithTools<DatabaseInformationTool>()
     .WithTools<ActiveSessionTool>()
     .WithTools<BlockingSessionTool>()
-    .WithTools<WaitStatisticTool>();
+    .WithTools<WaitStatisticTool>()
+    .WithTools<LongRunningQueryTool>();
 
 Log.Logger = new LoggerConfiguration()
     .WriteTo.Console()
@@ -86,6 +88,13 @@ app.MapGet(
     async (IWaitStatisticService service) =>
     {
         return Results.Ok(await service.GetWaitStatisticsAsync());
+    });
+
+    app.MapGet(
+    "/api/long-running-queries",
+    async (ILongRunningQueryService service) =>
+    {
+        return Results.Ok(await service.GetLongRunningQueriesAsync());
     });
 
 app.Run();

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SqlDbaMcp.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a16d8f11330026d70e8900b469d61f170aa8b131")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+805f6a6dfe1fa6d9252f9fd817f023618786562f")]
 [assembly: System.Reflection.AssemblyProductAttribute("SqlDbaMcp.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SqlDbaMcp.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
