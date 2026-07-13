@@ -18,23 +18,47 @@ public sealed class HealthRepository : IHealthRepository
     {
         const string sql = @"
 SELECT
-    @@SERVERNAME AS Name,
+    @@SERVERNAME AS ServerName,
     CASE
         WHEN DATABASEPROPERTYEX(DB_NAME(), 'Status') = 'ONLINE'
-            THEN 'Healthy'
-        ELSE 'Unhealthy'
-    END AS Summary;";
+            THEN 1
+        ELSE 0
+    END AS IsHealthy;";
 
         using var connection = _connectionFactory.CreateConnection();
 
         var result = await connection.QuerySingleAsync(sql);
 
-        return new HealthCheckResult
+        var healthResult = new HealthCheckResult
         {
-            Name = result.Name,
-            Status = HealthStatus.Healthy,
-            Summary = result.Summary,
+            ServerName = result.ServerName,
+            Score = result.IsHealthy == 1 ? 100 : 0,
+            OverallStatus = result.IsHealthy == 1
+                ? HealthStatus.Healthy
+                : HealthStatus.Critical,
             CheckedAt = DateTime.UtcNow
         };
+
+        healthResult.Checks.Add(new HealthCheck
+        {
+            Name = "SQL Server Availability",
+            Status = healthResult.OverallStatus,
+            Message = result.IsHealthy == 1
+                ? "SQL Server is online."
+                : "SQL Server is unavailable."
+        });
+
+        if (result.IsHealthy == 1)
+        {
+            healthResult.Recommendations.Add(
+                "Server is healthy.");
+        }
+        else
+        {
+            healthResult.Recommendations.Add(
+                "Investigate SQL Server availability immediately.");
+        }
+
+        return healthResult;
     }
 }

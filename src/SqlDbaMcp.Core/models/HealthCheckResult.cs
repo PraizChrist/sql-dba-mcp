@@ -1,14 +1,16 @@
 namespace SqlDbaMcp.Core.Models;
 
-public class HealthCheckResult
+public sealed class HealthCheckResult
 {
-    public string Name { get; set; } = string.Empty;
+    public string ServerName { get; set; } = string.Empty;
 
-    public HealthStatus Status { get; set; }
+    public int Score { get; set; }
 
-    public string Summary { get; set; } = string.Empty;
+    public HealthStatus OverallStatus { get; set; }
 
-    public List<string> Findings { get; set; } = [];
+    public List<HealthCheck> Checks { get; set; } = [];
+
+    public List<string> Recommendations { get; set; } = [];
 
     public DateTime CheckedAt { get; set; } = DateTime.UtcNow;
 }

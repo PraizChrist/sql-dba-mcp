@@ -15,17 +15,18 @@ public sealed class HealthCheckTool
     }
 
     [McpServerTool]
-    [Description("Checks the overall health of the SQL Server instance.")]
+    [Description("Returns an overall health assessment of the SQL Server instance.")]
     public async Task<object> CheckHealthAsync()
     {
         var health = await _healthService.GetServerHealthAsync();
 
         return new
         {
-            health.Name,
-            Status = health.Status.ToString(),
-            health.Summary,
-            health.Findings,
+            health.ServerName,
+            health.Score,
+            OverallStatus = health.OverallStatus.ToString(),
+            health.Checks,
+            health.Recommendations,
             health.CheckedAt
         };
     }

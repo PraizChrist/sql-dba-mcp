@@ -1,19 +1,32 @@
-using SqlDbaMcp.Core.Interfaces;
+using SqlDbaMcp.Application.Health.Evaluators;
 using SqlDbaMcp.Core.Models;
 
 namespace SqlDbaMcp.Application.Health;
 
 public sealed class HealthService : IHealthService
 {
-    private readonly IHealthRepository _repository;
+    private readonly IEnumerable<IHealthEvaluator> _evaluators;
 
-    public HealthService(IHealthRepository repository)
+    public HealthService(IEnumerable<IHealthEvaluator> evaluators)
     {
-        _repository = repository;
+        _evaluators = evaluators;
     }
 
-    public Task<HealthCheckResult> GetServerHealthAsync()
+    public async Task<HealthCheckResult> GetServerHealthAsync()
     {
-        return _repository.GetServerHealthAsync();
+        var health = new HealthCheckResult
+        {
+            ServerName = "Unknown",
+            Score = 100,
+            OverallStatus = HealthStatus.Healthy,
+            CheckedAt = DateTime.UtcNow
+        };
+
+        foreach (var evaluator in _evaluators)
+        {
+            await evaluator.EvaluateAsync(health);
+        }
+
+        return health;
     }
 }
