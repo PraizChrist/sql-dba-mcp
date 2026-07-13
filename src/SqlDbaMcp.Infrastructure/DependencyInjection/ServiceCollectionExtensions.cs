@@ -1,3 +1,4 @@
+using SqlDbaMcp.Infrastructure.Repositories.Health;
 using SqlDbaMcp.Infrastructure.Repositories.Backups;
 using SqlDbaMcp.Infrastructure.Repositories.LongRunningQueries;
 using SqlDbaMcp.Infrastructure.Repositories.WaitStatistics;
@@ -32,6 +33,7 @@ public static class ServiceCollectionExtensions
         services.AddScoped<IWaitStatisticRepository, WaitStatisticRepository>();
         services.AddScoped<ILongRunningQueryRepository, LongRunningQueryRepository>();
         services.AddScoped< IBackupHistoryRepository,  BackupHistoryRepository>();
+        services.AddScoped<IHealthRepository, HealthRepository>();
     
 
         return services;

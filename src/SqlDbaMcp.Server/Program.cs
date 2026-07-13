@@ -25,7 +25,8 @@ builder.Services.AddMcpServer()
     .WithTools<BlockingSessionTool>()
     .WithTools<WaitStatisticTool>()
     .WithTools<LongRunningQueryTool>()
-    .WithTools<BackupHistoryTool>();
+    .WithTools<BackupHistoryTool>()
+    .WithTools<HealthCheckTool>();
 
 Log.Logger = new LoggerConfiguration()
     .WriteTo.Console()
