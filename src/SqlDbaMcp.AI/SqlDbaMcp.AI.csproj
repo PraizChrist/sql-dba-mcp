@@ -23,4 +23,9 @@
   </None>
 </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\SqlDbaMcp.Application\SqlDbaMcp.Application.csproj" />
+      <ProjectReference Include="..\SqlDbaMcp.Infrastructure\SqlDbaMcp.Infrastructure.csproj" />
+    </ItemGroup>
+
 </Project>
