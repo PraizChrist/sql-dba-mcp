@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/SqlDbaMcp.AI/SqlDbaMcp.AI.csproj" />
     <Project Path="src/SqlDbaMcp.Application/SqlDbaMcp.Application.csproj" />
     <Project Path="src/SqlDbaMcp.Core/SqlDbaMcp.Core.csproj" />
     <Project Path="src/SqlDbaMcp.Features/SqlDbaMcp.Features.csproj" />
